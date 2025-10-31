@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArithmeticLib", "ArithmeticLib\ArithmeticLib.csproj", "{29828B18-8FD8-45BD-8460-E4BAEC50F1E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArithmeticLib.Tests", "ArithmeticLib.Tests\ArithmeticLib.Tests.csproj", "{7AA909DD-4530-40B4-8A99-4E7E46B3AB60}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29828B18-8FD8-45BD-8460-E4BAEC50F1E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29828B18-8FD8-45BD-8460-E4BAEC50F1E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29828B18-8FD8-45BD-8460-E4BAEC50F1E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29828B18-8FD8-45BD-8460-E4BAEC50F1E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7AA909DD-4530-40B4-8A99-4E7E46B3AB60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7AA909DD-4530-40B4-8A99-4E7E46B3AB60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7AA909DD-4530-40B4-8A99-4E7E46B3AB60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7AA909DD-4530-40B4-8A99-4E7E46B3AB60}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D50ADED-A3F2-4822-A403-CD33F1C9AEEF}
+	EndGlobalSection
+EndGlobal
